@@ -9,11 +9,7 @@
 - **Native IOKit SMART access** — uses `IOCreatePlugInInterfaceForService` + COM vtable calls, matching smartmontools' approach
 - **NVMe & ATA support** — reads full NVMe SMART/Health logs (14 fields) and ATA attribute tables (30 attributes with thresholds)
 - **No root required** — NVMe SMART data is accessible without `sudo` on macOS
-- **Tree-view disk list** — hierarchical display: whole disks as parent nodes, partitions as children
-- **Direction-aware health evaluation** — correctly handles "lower-is-better" attributes (temperature, error counts) alongside "higher-is-better" ones (spare capacity, life remaining)
-- **UInt32 normalized values** — no 255 cap on counters; displays full values with thousands separators
 - **Four-language i18n** — English, 简体中文, 繁體中文, 日本語, auto-detected from system locale
-- **Diagnostic tool** — `SMARTDiag` CLI for testing and debugging SMART reading pipeline
 
 ## Screenshots
 
