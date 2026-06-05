@@ -48,7 +48,7 @@
 
 ```bash
 # Clone
-git clone git@github.com:soranosoranosora/QDisk.git
+git clone https://github.com/SoraStr/QDisk.git
 cd QDisk
 
 # Build & run
